@@ -1,0 +1,50 @@
+family,label,nodes_failing_torque_tracking,of_nodes
+PI-SVPWM,1 kHz,37,76
+PI-SVPWM,1.5 kHz,22,76
+PI-SVPWM,2 kHz,14,76
+PI-SVPWM,2.5 kHz,7,76
+PI-DPWM1,1 kHz,37,76
+PI-DPWM1,1.5 kHz,22,76
+PI-DPWM1,2 kHz,14,76
+PI-DPWM1,2.5 kHz,7,76
+PI-DPWM-I,1 kHz,35,76
+PI-DPWM-I,1.5 kHz,22,76
+PI-DPWM-I,2 kHz,14,76
+PI-DPWM-I,2.5 kHz,7,76
+FCS Ts=10us,lam_sw=10000,7,76
+FCS Ts=10us rho=0.04,lam_sw=0,1,76
+FCS Ts=10us rho=0.04,lam_sw=10,1,76
+FCS Ts=10us rho=0.04,lam_sw=30,1,76
+FCS Ts=10us rho=0.04,lam_sw=100,1,76
+FCS Ts=10us rho=0.04,lam_sw=300,1,76
+FCS Ts=10us rho=0.04,lam_sw=1000,1,76
+FCS Ts=10us rho=0.04,lam_sw=3000,2,76
+FCS Ts=10us rho=0.04,lam_sw=10000,15,76
+FCS Ts=20us rho=0.04,lam_sw=0,2,76
+FCS Ts=20us rho=0.04,lam_sw=10,2,76
+FCS Ts=20us rho=0.04,lam_sw=30,2,76
+FCS Ts=20us rho=0.04,lam_sw=100,2,76
+FCS Ts=20us rho=0.04,lam_sw=300,2,76
+FCS Ts=20us rho=0.04,lam_sw=1000,2,76
+FCS Ts=20us rho=0.04,lam_sw=3000,2,76
+FCS Ts=20us rho=0.04,lam_sw=10000,6,76
+FCS Ts=50us rho=0.04,lam_sw=0,2,76
+FCS Ts=50us rho=0.04,lam_sw=10,2,76
+FCS Ts=50us rho=0.04,lam_sw=30,2,76
+FCS Ts=50us rho=0.04,lam_sw=100,2,76
+FCS Ts=50us rho=0.04,lam_sw=300,2,76
+FCS Ts=50us rho=0.04,lam_sw=1000,2,76
+FCS Ts=50us rho=0.04,lam_sw=3000,2,76
+FCS Ts=50us rho=0.04,lam_sw=10000,3,76
+FCS Ts=10us rho=5,lam_sw=3000,5,76
+FCS Ts=10us rho=5,lam_sw=10000,30,76
+FCS Ts=20us rho=5,lam_sw=3000,3,76
+FCS Ts=20us rho=5,lam_sw=10000,7,76
+FCS Ts=50us rho=5,lam_sw=0,2,76
+FCS Ts=50us rho=5,lam_sw=10,2,76
+FCS Ts=50us rho=5,lam_sw=30,2,76
+FCS Ts=50us rho=5,lam_sw=100,5,76
+FCS Ts=50us rho=5,lam_sw=300,2,76
+FCS Ts=50us rho=5,lam_sw=1000,3,76
+FCS Ts=50us rho=5,lam_sw=3000,7,76
+FCS Ts=50us rho=5,lam_sw=10000,6,76

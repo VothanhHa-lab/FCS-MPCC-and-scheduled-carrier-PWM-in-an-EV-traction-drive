@@ -1,0 +1,19 @@
+method,limit,carrier_set,loss_Wh_per_km,ripple_mean_Nm,ripple_rel_mean_pct,fsw_mean_kHz,viol_time_frac,infeasible_time_frac
+PI-SVPWM,abs3,carriers 1-20 kHz (used),10.8961,4.6857,19.9225,4.0843,0.0,0.0
+PI-SVPWM,abs3,carriers 2.5-20 kHz,10.9615,3.9006,18.1118,4.4035,0.0,0.0
+PI-SVPWM,abs1,carriers 1-20 kHz (used),11.0553,3.1791,15.8243,4.964,0.0,0.0
+PI-SVPWM,abs1,carriers 2.5-20 kHz,11.0775,3.0517,15.3487,5.0729,0.0,0.0
+PI-SVPWM,rel5,carriers 1-20 kHz (used),11.2709,2.3972,12.2296,6.3171,0.0,0.0
+PI-SVPWM,rel5,carriers 2.5-20 kHz,11.2864,2.34,12.0384,6.3813,0.0,0.0
+PI-DPWM1,abs3,carriers 1-20 kHz (used),10.8309,5.7406,23.1704,4.7893,0.0,0.0
+PI-DPWM1,abs3,carriers 2.5-20 kHz,10.8392,5.5266,22.7331,4.8471,0.0,0.0
+PI-DPWM1,abs1,carriers 1-20 kHz (used),11.0586,3.2567,16.236,6.4391,0.0,0.0
+PI-DPWM1,abs1,carriers 2.5-20 kHz,11.0621,3.2115,16.084,6.4634,0.0,0.0
+PI-DPWM1,rel5,carriers 1-20 kHz (used),11.2827,2.4183,12.4178,8.2993,0.0,0.0
+PI-DPWM1,rel5,carriers 2.5-20 kHz,11.2853,2.3902,12.3086,8.3176,0.0,0.0
+PI-DPWM-I,abs3,carriers 1-20 kHz (used),10.8253,5.7371,23.1282,4.7997,0.0,0.0
+PI-DPWM-I,abs3,carriers 2.5-20 kHz,10.8327,5.5329,22.7113,4.8551,0.0,0.0
+PI-DPWM-I,abs1,carriers 1-20 kHz (used),11.047,3.2556,16.2242,6.4472,0.0,0.0
+PI-DPWM-I,abs1,carriers 2.5-20 kHz,11.0503,3.2091,16.0656,6.4717,0.0,0.0
+PI-DPWM-I,rel5,carriers 1-20 kHz (used),11.2683,2.4151,12.3878,8.3066,0.0,0.0
+PI-DPWM-I,rel5,carriers 2.5-20 kHz,11.2708,2.387,12.2787,8.3247,0.0,0.0

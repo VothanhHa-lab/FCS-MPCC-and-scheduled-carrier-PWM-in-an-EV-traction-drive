@@ -1,0 +1,3 @@
+flux,psi_mWb,hysteresis,eddy+excess,total,FEA_hysteresis,FEA_eddy,FEA_total,ratio
+dq model,96.014,240.794,277.199,517.993,317.995,137.449,455.444,1.137
+from MotorXP voltages,95.893,240.184,276.553,516.737,317.995,137.449,455.444,1.135

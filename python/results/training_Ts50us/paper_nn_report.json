@@ -1,0 +1,36 @@
+{
+  "random_sample_split": {
+    "n_train": 2940,
+    "n_val": 630,
+    "n_test": 630,
+    "mse_train": 1.1614707476770705,
+    "mse_val": 1.2156464585595448,
+    "mse_test": 1.137521079520924,
+    "epochs": 74
+  },
+  "condition_split": {
+    "n_train": 2975,
+    "n_val": 525,
+    "n_test": 700,
+    "mse_train": 1.2597934083720854,
+    "mse_val": 1.1959549756492647,
+    "mse_test": 1.256268685911204,
+    "epochs": 82,
+    "test_conditions": [
+      "L-20%@2500rpm,iq900",
+      "nominal@2500rpm,iq500",
+      "Rs+50%@2500rpm,iq500",
+      "psi-10%@500rpm,iq500"
+    ]
+  },
+  "best_fixed_pair": [
+    0.2,
+    2.0
+  ],
+  "label_ratio_counts": {
+    "0.04": 13,
+    "0.2": 3,
+    "0.1": 7,
+    "0.25": 1
+  }
+}

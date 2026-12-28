@@ -1,0 +1,25 @@
+case,iron,limit,method,loss_Wh_per_km,vs_DPWMI_pct,torque_error_pct
+equal command,True,abs3,PI-DPWM-I,10.843,0.0,0.099
+equal command,True,abs3,"FCS (Ts, lam_sw)",10.595,-2.284,-11.932
+equal command,True,abs1,PI-DPWM-I,11.039,0.0,-0.327
+equal command,True,abs1,"FCS (Ts, lam_sw)",11.197,1.435,-5.884
+equal command,True,rel5,PI-DPWM-I,11.238,0.0,-0.704
+equal command,True,rel5,"FCS (Ts, lam_sw)",11.338,0.888,-5.852
+equal command,False,abs3,PI-DPWM-I,3.575,0.0,0.33
+equal command,False,abs3,"FCS (Ts, lam_sw)",3.22,-9.93,-12.096
+equal command,False,abs1,PI-DPWM-I,3.827,0.0,-0.18
+equal command,False,abs1,"FCS (Ts, lam_sw)",3.945,3.072,-5.885
+equal command,False,rel5,PI-DPWM-I,4.085,0.0,-0.661
+equal command,False,rel5,"FCS (Ts, lam_sw)",4.122,0.903,-5.851
+equal torque,True,abs3,PI-DPWM-I,10.825,0.0,-0.035
+equal torque,True,abs3,"FCS (Ts, lam_sw)",11.057,2.143,-0.165
+equal torque,True,abs1,PI-DPWM-I,11.047,0.0,-0.063
+equal torque,True,abs1,"FCS (Ts, lam_sw)",11.455,3.69,-0.005
+equal torque,True,rel5,PI-DPWM-I,11.268,0.0,-0.009
+equal torque,True,rel5,"FCS (Ts, lam_sw)",11.631,3.221,0.008
+equal torque,False,abs3,PI-DPWM-I,3.55,0.0,-0.051
+equal torque,False,abs3,"FCS (Ts, lam_sw)",3.656,2.972,0.213
+equal torque,False,abs1,PI-DPWM-I,3.831,0.0,-0.058
+equal torque,False,abs1,"FCS (Ts, lam_sw)",4.189,9.342,-0.031
+equal torque,False,rel5,PI-DPWM-I,4.113,0.0,-0.013
+equal torque,False,rel5,"FCS (Ts, lam_sw)",4.388,6.676,-0.029
